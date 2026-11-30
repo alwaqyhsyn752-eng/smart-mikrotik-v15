@@ -40,7 +40,7 @@ init(autoreset=True)
 
 # ==================== CONFIG ====================
 STATUS_PATH          = "/status?var=callBack"
-DEFAULT_TARGET       = http://t.com/
+DEFAULT_TARGET       = "http://t.com/"
 DEFAULT_PREFIX       = ""
 DEFAULT_SUFFIX       = ""
 DEFAULT_VAR_DIGITS   = ""
