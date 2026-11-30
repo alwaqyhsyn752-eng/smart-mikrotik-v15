@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+history_*.db
+valid_*.txt
