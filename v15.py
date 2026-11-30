@@ -41,7 +41,7 @@ init(autoreset=True)
 # ==================== CONFIG ====================
 STATUS_PATH          = "/status?var=callBack"
 DEFAULT_TARGET       = "http://7.7.7.7"
-DEFAULT_PREFIX       = ""5
+DEFAULT_PREFIX       = "530495"
 DEFAULT_SUFFIX       = ""45
 DEFAULT_VAR_DIGITS   = 5
 DEFAULT_MAX_ATTEMPTS = 100000
@@ -120,7 +120,7 @@ def parse_uptime_seconds(s):
     mi = int(m.group(3) or 0)
     sec = int(m.group(4) or 0)
     return d * 86400 + h * 3600 + mi * 60 + sec
-
+الكود-الصحيح
 
 def human_bytes(n):
     try:
