@@ -40,14 +40,14 @@ init(autoreset=True)
 
 # ==================== CONFIG ====================
 STATUS_PATH          = "/status?var=callBack"
-DEFAULT_TARGET       = "http://7.7.7.7"
-DEFAULT_PREFIX       = ""5
-DEFAULT_SUFFIX       = ""45
-DEFAULT_VAR_DIGITS   = 5
-DEFAULT_MAX_ATTEMPTS = 100000
+DEFAULT_TARGET       = http://t.com/
+DEFAULT_PREFIX       = ""
+DEFAULT_SUFFIX       = ""
+DEFAULT_VAR_DIGITS   = ""
+DEFAULT_MAX_ATTEMPTS = ""
 
-MAX_CONCURRENT     = 15
-REQUEST_TIMEOUT    = 4
+MAX_CONCURRENT     = 4
+REQUEST_TIMEOUT    = 15
 STATUS_TIMEOUT     = 3
 RETRY_ATTEMPTS     = 2
 RETRY_DELAY        = 0.8
