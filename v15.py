@@ -41,7 +41,7 @@ init(autoreset=True)
 # ==================== CONFIG ====================
 STATUS_PATH          = "/status?var=callBack"
 DEFAULT_TARGET       = "http://7.7.7.7"
-DEFAULT_PREFIX       = "530495"
+DEFAULT_PREFIX       = ""5
 DEFAULT_SUFFIX       = ""45
 DEFAULT_VAR_DIGITS   = 5
 DEFAULT_MAX_ATTEMPTS = 100000
