@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+خ#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 ╔══════════════════════════════════════════════════════════════╗
@@ -1161,19 +1161,12 @@ def main():
     name_raw = input(f"{Fore.CYAN}Network name [default: {host}]: {Fore.RESET}").strip()
     network_name = name_raw if name_raw else ""
 
-    prefix = _ask("Prefix", DEFAULT_PREFIX)
-    suffix = _ask("Suffix", DEFAULT_SUFFIX)
-
-    try:
-        var_digits = int(_ask("Variable digits", str(DEFAULT_VAR_DIGITS)))
-    except ValueError:
-        var_digits = DEFAULT_VAR_DIGITS
-
-    try:
-        max_attempts = int(_ask("Max attempts", str(DEFAULT_MAX_ATTEMPTS)))
-    except ValueError:
-        max_attempts = DEFAULT_MAX_ATTEMPTS
-
+    print(f"\n{Fore.CYAN}[*] Configuration guide:")
+print(f"{Fore.YELLOW}    Prefix        : 5")
+print(f"{Fore.YELLOW}    Suffix        : 32")
+print(f"{Fore.YELLOW}    Variable digits: 7")
+print(f"{Fore.YELLOW}    Max attempts  : 100000")
+print(f"{Fore.CYAN}    These values are examples only.\n")
     slug_preview = sanitize_name(network_name) if network_name else sanitize_name(host)
     if not slug_preview:
         slug_preview = "default"
